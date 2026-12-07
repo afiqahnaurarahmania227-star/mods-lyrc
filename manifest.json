@@ -1,0 +1,8 @@
+{
+  "name": "lyric_overlay",
+  "description": "Putar lagu .ogg + tampilkan lirik .lrc di layar",
+  "version": "0.1.0",
+  "author": "you",
+  "type": "preload-native",
+  "entry": "liblyric_overlay.so"
+}
